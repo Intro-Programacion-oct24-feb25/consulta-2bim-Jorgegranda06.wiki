@@ -30,3 +30,8 @@ La recursión implica que una función se llame a sí misma directa o indirectam
 
 En Python, una función recursiva se define como cualquier otra función, pero incluye una llamada a sí misma. La sintaxis y la estructura de una función recursiva siguen la definición de función típica en Python, con el agregado de una o más condiciones que hacen que la función se llame a sí misma.
 
+### Bibliografia
+-https://www.geeksforgeeks.org/introduction-to-recursion-2/
+-https://www.geeksforgeeks.org/recursion-in-java/
+-https://www.geeksforgeeks.org/recursion-in-python/
+
